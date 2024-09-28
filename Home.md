@@ -1,3 +1,4 @@
+```
 #xhofe/alist:latest
 
 # wangxian/alpine-php:latest
@@ -41,3 +42,4 @@
 
 #支持指定架构
 #--platform=linux/arm64 xiaoyaliu/alist
+```
