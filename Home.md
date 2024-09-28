@@ -1,6 +1,12 @@
 ```
 #xhofe/alist:latest
 
+wangxian/alpine-redis:7.0.15
+
+#caddy:2.6-alpine
+#caddy:2.7-alpine
+#caddy:2.8-alpine
+
 # wangxian/alpine-php:latest
 # wangxian/alpine-php:v7.4.29
 # wangxian/alpine-php:v8.0.20
@@ -32,10 +38,6 @@
 # wangxian/alpine-java:jdk8
 # wangxian/alpine-java:jre11
 # wangxian/alpine-java:jre8
-
-#caddy:2.6-alpine
-#caddy:2.7-alpine
-#caddy:2.8-alpine
 
 #支持私库
 #k8s.gcr.io/kube-state-metrics/kube-state-metrics:v2.0.0
