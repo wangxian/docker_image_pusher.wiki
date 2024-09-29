@@ -39,6 +39,8 @@ wangxian/alpine-redis:7.0.15
 # wangxian/alpine-java:jre11
 # wangxian/alpine-java:jre8
 
+# wangxian/as-ping:v5.16.1
+
 #支持私库
 #k8s.gcr.io/kube-state-metrics/kube-state-metrics:v2.0.0
 
