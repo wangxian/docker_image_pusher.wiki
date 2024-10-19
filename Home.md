@@ -22,6 +22,10 @@ wangxian/alpine-redis:7.0.15
 # wangxian/alpine-python:latest
 # wangxian/alpine-python:3.10
 # wangxian/alpine-python:3.10.14
+# wangxian/alpine-python:3.11
+# wangxian/alpine-python:3.11.10
+# wangxian/alpine-python:3.12
+# wangxian/alpine-python:3.12.17
 
 # wangxian/alpine-postgres:latest
 # wangxian/alpine-postgres:16
@@ -46,4 +50,7 @@ wangxian/alpine-redis:7.0.15
 
 #支持指定架构
 #--platform=linux/arm64 xiaoyaliu/alist
+
+docker pull registry.cn-beijing.aliyuncs.com/xian366/alpine-mysql:10.6.16
+docker pull registry.cn-beijing.aliyuncs.com/xian366/alpine-mysql:10.6.16
 ```
