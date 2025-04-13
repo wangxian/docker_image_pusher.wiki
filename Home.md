@@ -2,6 +2,16 @@
 #xhofe/alist:latest
 
 wangxian/alpine-redis:7.0.15
+wangxian/as-ping:v5.16.1
+wangxian/as-ping:v5.22.0
+wangxian/as-ping:v5.23.0
+wangxian/as-ping:v5.24.0
+wangxian/as-ping:v5.25.1
+wangxian/as-ping:v5.26.0
+wangxian/as-ping:v5.27.0
+wangxian/as-ping:v5.28.0
+wangxian/as-ping:v5.29.3
+wangxian/as-ping:v5.30.0
 
 #caddy:2.6-alpine
 #caddy:2.7-alpine
